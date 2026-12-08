@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Calculator</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <main class="calculator">
+    <h1>Calculator</h1>
+
+    <section class="card" aria-label="Calculator">
+      <div id="display" class="display" role="status" aria-live="polite">0</div>
+      <div id="error" class="error" role="alert" hidden></div>
+
+      <div class="keys">
+        <button class="key fn" data-action="clear">C</button>
+        <button class="key fn" data-key="(">(</button>
+        <button class="key fn" data-key=")">)</button>
+        <button class="key op" data-key="/">÷</button>
+
+        <button class="key" data-key="7">7</button>
+        <button class="key" data-key="8">8</button>
+        <button class="key" data-key="9">9</button>
+        <button class="key op" data-key="*">×</button>
+
+        <button class="key" data-key="4">4</button>
+        <button class="key" data-key="5">5</button>
+        <button class="key" data-key="6">6</button>
+        <button class="key op" data-key="-">−</button>
+
+        <button class="key" data-key="1">1</button>
+        <button class="key" data-key="2">2</button>
+        <button class="key" data-key="3">3</button>
+        <button class="key op" data-key="+">+</button>
+
+        <button class="key" data-key="0">0</button>
+        <button class="key" data-key=".">.</button>
+        <button class="key fn" data-action="backspace">⌫</button>
+        <button class="key eq" data-action="equals">=</button>
+      </div>
+    </section>
+
+    <section class="card history" aria-label="Calculation history">
+      <div class="history-header">
+        <h2>History</h2>
+        <button id="refresh-history" class="link-btn" type="button">Refresh</button>
+      </div>
+      <ul id="history-list" class="history-list">
+        <li class="history-empty">No calculations yet.</li>
+      </ul>
+    </section>
+  </main>
+
+  <script src="/static/script.js"></script>
+</body>
+</html>

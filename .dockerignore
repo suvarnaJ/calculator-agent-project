@@ -1,0 +1,15 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.git/
+.gitignore
+.euron/
+EURON.md
+Dockerfile
+.dockerignore
+README.md
+prompts.md
